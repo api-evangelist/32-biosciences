@@ -86,10 +86,11 @@ Model Context Protocol servers that expose the API to agents.
 
 - [32 Biosciences MCP (candidate)](https://apis.io/servers/32-biosciences/32-biosciences-mcp-candidate/)
 
-#### Overlays (1)
+#### Overlays (2)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [32 Biosciences Content Certification Overlay](https://apis.io/overlays/32-biosciences/32-biosciences-content-certification-overlay/)
 - [32 Biosciences Content Overlay](https://apis.io/overlays/32-biosciences/32-biosciences-content-overlay/)
 
 #### Security (2)
@@ -122,18 +123,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 17.0** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 16.0** — emerging · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
-| Discoverability | 58.0 |
+| Discoverability | 58.9 |
 | Contract quality | 7.3 |
 | Contract governance | 4.5 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 30.4 |
-| Access clarity | 10.5 |
+| Access clarity | 8.5 |
 
-**Agent readiness 7.9** — agent-aware
+**Agent readiness 7.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -156,8 +157,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 16.4** — Health
+**Regulatory alignment 11.7** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/32-biosciences/](https://apis.io/providers/32-biosciences/).
 
